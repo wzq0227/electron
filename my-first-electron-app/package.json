@@ -38,6 +38,9 @@
     },
     "files": [
       "main.js",
+      "preload.js",
+      "renderer.js",
+      "styles.css",
       "index.html",
       "package.json"
     ]

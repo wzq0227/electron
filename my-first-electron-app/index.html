@@ -2,19 +2,91 @@
 <html>
   <head>
     <meta charset="UTF-8" />
-    <!-- https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP -->
-    <meta
-      http-equiv="Content-Security-Policy"
-      content="default-src 'self'; script-src 'self'"
-    />
-    <meta
-      http-equiv="X-Content-Security-Policy"
-      content="default-src 'self'; script-src 'self'"
-    />
-    <title>Hello from Electron renderer!</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self' data:;" />
+    <meta http-equiv="X-Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self' data:;" />
+    <title>App</title>
+    <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <h1>Hello from Electron renderer!</h1>
-    <p>👋</p>
+    <div id="app-root">
+      <header class="app-header">
+        <div class="brand">yt1d.com</div>
+        <nav class="nav">
+          <a class="nav-link" href="#">Youtube Downloader</a>
+          <a class="nav-link" href="#">Youtube To Mp4</a>
+          <a class="nav-link" href="#">Facebook Video Downloader</a>
+          <a class="nav-link" href="#">English</a>
+        </nav>
+      </header>
+
+      <main class="app-main">
+        <section class="hero">
+          <h1 class="hero-title">YouTube Video Downloader</h1>
+          <p class="hero-sub">download YouTube videos to video and audio format online for free</p>
+
+          <div class="search-wrap">
+            <input class="search-input" placeholder="Search keywords or paste video link here" />
+            <button class="search-btn">Search</button>
+          </div>
+
+          <p class="hero-note">Copyrighted content is not available for download with this tool.</p>
+        </section>
+
+        <section class="features">
+          <div class="feature">
+            <div class="feat-icon"></div>
+            <h3 class="feat-title">Versatility in Format</h3>
+            <p class="feat-desc">Download YouTube videos to audio, video (MP4), and audio-less video files.</p>
+          </div>
+          <div class="feature">
+            <div class="feat-icon"></div>
+            <h3 class="feat-title">High Quality Options</h3>
+            <p class="feat-desc">Support Full HD, 1080p, 4K and even 8K where available.</p>
+          </div>
+          <div class="feature">
+            <div class="feat-icon"></div>
+            <h3 class="feat-title">Absolutely Free</h3>
+            <p class="feat-desc">Unlimited downloads without signup; privacy-first experience.</p>
+          </div>
+          <div class="feature">
+            <div class="feat-icon"></div>
+            <h3 class="feat-title">Cross-Platform</h3>
+            <p class="feat-desc">Works on Mac, Windows and Android via modern browsers.</p>
+          </div>
+        </section>
+
+        <section class="howto">
+          <h2 class="howto-title">How to download videos via YT1D</h2>
+          <ol class="steps">
+            <li class="step"><span class="step-num">01</span> Copy the video link and paste it into the input field.</li>
+            <li class="step"><span class="step-num">02</span> Click the "Download" button and wait for processing.</li>
+            <li class="step"><span class="step-num">03</span> Choose format and quality, then click "Download" to save.</li>
+          </ol>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div class="footer-inner">
+          <div class="foot-brand">yt1d.com</div>
+          <div class="foot-links">
+            <div class="col">
+              <div class="col-title">Quick Links</div>
+              <a href="#" class="foot-link">Home</a>
+              <a href="#" class="foot-link">YouTube Thumbnail Downloader</a>
+              <a href="#" class="foot-link">YouTube Shorts Downloader</a>
+            </div>
+            <div class="col">
+              <a href="#" class="foot-link">Terms of Use</a>
+              <a href="#" class="foot-link">Copyright</a>
+              <a href="#" class="foot-link">Privacy Policy</a>
+            </div>
+          </div>
+        </div>
+        <div class="copyright">©Copyright yt1d.com</div>
+      </footer>
+    </div>
+
+    <script src="renderer.js"></script>
   </body>
 </html>
